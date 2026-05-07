@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#7b5059",
+                    "secondary": "#8b4c50",
+                    "background": "#fff8f4",
+                    "surface": "#fff8f4",
+                    "surface-container": "#f3ede9",
+                    "surface-container-low": "#f9f2ee",
+                    "surface-container-high": "#eee7e3",
+                    "surface-container-highest": "#e8e1dd",
+                    "on-surface": "#1e1b19",
+                    "on-surface-variant": "#504446",
+                    "primary-fixed": "#ffd9df",
+                    "primary-fixed-dim": "#f0b8c3",
+                    "secondary-container": "#ffafb1",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#7b3f42",
+                    "outline": "#827376",
+                    "outline-variant": "#d4c2c4",
+                    "primary-container": "#966871",
+                    "on-primary-container": "#fffbff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "sm": "8px",
+                    "md": "16px",
+                    "lg": "24px",
+                    "unit": "4px",
+                    "xl": "40px",
+                    "gutter": "20px",
+                    "xs": "4px",
+                    "container-margin": "32px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Plus Jakarta Sans"],
+                    "h2": ["Noto Serif"],
+                    "h1": ["Noto Serif"],
+                    "h3": ["Noto Serif"],
+                    "label-sm": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .flavor-badge {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            border-radius: 50%;
+            font-family: 'Noto Serif', serif;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Navigation -->
+<nav class="sticky top-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-[0_4px_20px_0_rgba(123,80,89,0.1)] border-b border-outline-variant/20">
+<div class="flex justify-between items-center max-w-[1280px] mx-auto px-lg py-md w-full">
+<a class="font-h3 text-h3 text-primary tracking-tight" href="#home">童話泡芙</a>
+<div class="hidden md:flex items-center gap-xl">
+<a class="font-body-md text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#home">首頁</a>
+<a class="font-body-md text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#intro">品牌精神</a>
+<a class="font-body-md text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#seasonal">季節限定</a>
+<a class="font-body-md text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#menu">美味菜單</a>
+<a class="font-body-md text-on-surface-variant font-medium hover:text-primary transition-colors duration-300" href="#about">門市資訊</a>
+<button class="bg-primary text-on-primary px-lg py-sm rounded-xl font-label-sm text-label-sm hover:scale-[0.98] transition-all duration-300 shadow-md">立即訂購</button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[90vh] flex items-center overflow-hidden" id="home">
+<div class="absolute inset-0 z-0">
+<img alt="童話泡芙精緻甜點" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uj87Rzz7Yh6IAMPhbnV7VMieXMPQ3VAomOTB86cCyL34aHt49BnSC5XHeWaSnnDYENmrifXXmy5Kg38Fq2ju3fiKKLNW1qPnjWYCLimO9Gj-KgddHKQmd7-DUA39OKRB-wsQhUs56B6wPtzjOqb5ylhSWvrkCE_xqBwyk4l1KcWANTWGxLw2y7eQVI200gqgzJyrj6HKZ0SdAjwDCoap2BPOrXL5zDrLVhH-6UbckSqGdqa3CcRLeVos3FDwVGbljmIrQuHzhu59g"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/60 to-transparent"></div>
+</div>
+<div class="max-w-[1280px] mx-auto px-lg w-full relative z-10">
+<div class="max-w-2xl">
+<span class="font-label-sm text-label-sm text-primary tracking-widest uppercase mb-md block">Handcrafted Elegance in Taiping</span>
+<h1 class="font-h1 text-h1 text-on-surface mb-lg">童話般的好滋味<br/><span class="text-primary italic">日常的甜蜜浪漫</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl max-w-lg">
+                    台中太平必吃手作甜點。堅持每日現烤，選用頂級日本麵粉與法國發酵奶油，為您的生活點綴一份純粹的幸福感。
+                </p>
+<div class="flex gap-md">
+<button class="bg-primary text-on-primary px-xl py-md rounded-xl font-label-sm text-label-sm shadow-lg hover:scale-[0.98] transition-all">
+                        立即預訂
+                    </button>
+<a class="border border-primary/20 text-primary px-xl py-md rounded-xl font-label-sm text-label-sm hover:bg-primary/5 transition-all text-center" href="#menu">
+                        查看目錄
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Brand Intro Section -->
+<section class="py-xl bg-surface-container-low" id="intro">
+<div class="max-w-[1280px] mx-auto px-lg">
+<div class="text-center mb-xl max-w-3xl mx-auto">
+<h2 class="font-h2 text-h2 text-on-surface mb-md">職人手作的堅持</h2>
+<p class="font-body-lg text-on-surface-variant">童話泡芙深耕台中太平，秉持著對甜點的熱愛，將每一份點心視為藝術品。我們嚴選各國頂級食材，由經驗豐富的職人每日新鮮現製，讓您在太平也能品嚐到精品級的法式風味。</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-xl">
+<div class="bg-surface p-lg rounded-xl shadow-sm flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-primary-fixed mb-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]">favorite</span>
+</div>
+<h3 class="font-h3 text-h3 mb-md">太平在地首選</h3>
+<p class="font-body-md text-on-surface-variant">深耕台中太平，成為無數在地人心中最溫暖的甜點記憶。</p>
+</div>
+<div class="bg-surface p-lg rounded-xl shadow-sm flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-primary-fixed mb-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]">workspace_premium</span>
+</div>
+<h3 class="font-h3 text-h3 mb-md">匠心職人手作</h3>
+<p class="font-body-md text-on-surface-variant">嚴選頂級食材，由職人每日鮮製，確保每一口都是完美比例。</p>
+</div>
+<div class="bg-surface p-lg rounded-xl shadow-sm flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full bg-primary-fixed mb-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[32px]">payments</span>
+</div>
+<h3 class="font-h3 text-h3 mb-md">極致高 CP 值</h3>
+<p class="font-body-md text-on-surface-variant">平實的價格，精品級的味蕾享受，讓美味成為生活的日常。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Seasonal Highlights -->
+<section class="py-xl" id="seasonal">
+<div class="max-w-[1280px] mx-auto px-lg">
+<div class="flex justify-between items-end mb-xl">
+<div>
+<h2 class="font-h2 text-h2 text-on-surface">季節限定</h2>
+<p class="text-on-surface-variant font-body-md italic">Seasonal Delights</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Strawberry Roll -->
+<div class="group">
+<div class="relative aspect-square overflow-hidden rounded-2xl mb-md shadow-md">
+<img alt="草莓生乳捲" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0ugG2Tnk4EMUUI2Ut4kO4W4XOlfk2tDNyQHVS3h2-5MHB19pVEl0K4d7Qsohmq66ZPNHLtcF44pYBNrOBI67FBfhKTzNHbkBXe8kHdm5n9Ext7CFZbe-9w_Dv4PENGhZEVoo3qvt84vRvhSdzcoMk9ags75XUaVACY8krP0NnVcXP-Lhhi2T8ocYCFC4q4CAFsjsNH25upG7Q2TPP_ynGnrlMo6DEogaOY_ZFOj8F5mPN8mSXq-Jeuh5QiVpjhiupCgMBURBR1hZbw"/>
+<div class="absolute top-lg right-lg flavor-badge">S</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-h3 text-h3 text-on-surface">草莓生乳捲</h3>
+<span class="bg-secondary-container/40 text-on-secondary-container px-sm py-[2px] rounded-full font-label-sm text-[12px] mt-xs inline-block">冬季限定</span>
+</div>
+<span class="font-h3 text-h3 text-primary">$149</span>
+</div>
+</div>
+<!-- Crepe Cake -->
+<div class="group">
+<div class="relative aspect-square overflow-hidden rounded-2xl mb-md shadow-md">
+<img alt="多口味千層蛋糕" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0uhAoZAEro6KKxWNyuKcEolEWPriSm-OJ0XchMHrhWnmMYYD8o4ekGC1fSS2nLP5ZruM-uVi1QCN_zrSUNm2m-i2YHe5uWHgWS0FREpav-C9P8TBwvVLYLPRKLcHU4u_GJAuzgbDT9EiaFMxQhwxX19SNSGIKvTz67Ok4M4eH96y5YH9LCvGeEKLl0aHwweDqtIO5Bq-DxFg0jYQ659JqVjl2Z6LZh7fTli5-MDZGFWoLMm6Fnn18SewCO3xa4b8jGpP6hDIge4riA"/>
+<div class="absolute top-lg right-lg flavor-badge">M</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-h3 text-h3 text-on-surface">多口味千層蛋糕</h3>
+<span class="bg-secondary-container/40 text-on-secondary-container px-sm py-[2px] rounded-full font-label-sm text-[12px] mt-xs inline-block">超人氣推薦</span>
+</div>
+<span class="font-h3 text-h3 text-primary">$149</span>
+</div>
+</div>
+<!-- Taro Pudding -->
+<div class="group">
+<div class="relative aspect-square overflow-hidden rounded-2xl mb-md shadow-md">
+<img alt="芋見泥布了組合" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0ui2qAJcGApWhY18nP4BDwRsXb2MfJleVGE1yqk0mq4gGA9tznZlCa7cNSW7lKxPDAXUur12IoTrGKmhBT_bE7KhtK7Zp7k4PqJxuc4m7SBLCQfKKTSpYRJ8gN_qkvzb2flpCIpbUgex3A51VY7j1Kjt9i7fpKOCJcWLt90CRBtxtgyAZfrYQb2C1pIExS4-T64I0qi6JXc6jq_iRG0z24YOfYqn0D8ZUCRTdOIn4LDYjNItPwEiIwUE3WD9mZt4CB3I4YmEhICoLA"/>
+<div class="absolute top-lg right-lg flavor-badge">T</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-h3 text-h3 text-on-surface">芋見泥布了蛋糕</h3>
+<span class="bg-secondary-container/40 text-on-secondary-container px-sm py-[2px] rounded-full font-label-sm text-[12px] mt-xs inline-block">口碑熱銷</span>
+</div>
+<span class="font-h3 text-h3 text-primary">$250</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Full Menu Section -->
+<section class="py-xl bg-surface-container" id="menu">
+<div class="max-w-[1280px] mx-auto px-lg">
+<div class="text-center mb-xl">
+<h2 class="font-h2 text-h2 text-on-surface">美味菜單</h2>
+<p class="font-body-md text-on-surface-variant">Full Menu &amp; Pricing</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-xl">
+<!-- Artisan Puffs -->
+<div class="bg-surface rounded-2xl p-lg shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-md mb-lg">
+<span class="material-symbols-outlined text-primary">bakery_dining</span>
+<h3 class="font-h3 text-h3 text-on-surface">經典職人泡芙</h3>
+</div>
+<ul class="space-y-md">
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">原味牛奶泡芙 (6顆/盒)</span>
+<span class="font-bold text-primary">$150</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">酥皮巧克力泡芙 (6顆/盒)</span>
+<span class="font-bold text-primary">$180</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">法式香草泡芙 (單顆)</span>
+<span class="font-bold text-primary">$35</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">伯爵紅茶泡芙 (單顆)</span>
+<span class="font-bold text-primary">$40</span>
+</li>
+</ul>
+</div>
+<!-- Swiss Rolls & Cakes -->
+<div class="bg-surface rounded-2xl p-lg shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-md mb-lg">
+<span class="material-symbols-outlined text-primary">cake</span>
+<h3 class="font-h3 text-h3 text-on-surface">生乳捲與蛋糕</h3>
+</div>
+<ul class="space-y-md">
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">原味純乳生乳捲</span>
+<span class="font-bold text-primary">$280</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">草莓生乳捲 (季節限定)</span>
+<span class="font-bold text-primary">$149 / 片</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">多口味千層蛋糕 (切片)</span>
+<span class="font-bold text-primary">$149</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">伯爵紅茶捲</span>
+<span class="font-bold text-primary">$149 / 片</span>
+</li>
+</ul>
+</div>
+<!-- Value Combos -->
+<div class="bg-surface rounded-2xl p-lg shadow-sm border border-outline-variant/30">
+<div class="flex items-center gap-md mb-lg">
+<span class="material-symbols-outlined text-primary">celebration</span>
+<h3 class="font-h3 text-h3 text-on-surface">超值美味組合</h3>
+</div>
+<ul class="space-y-md">
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">芋見泥布了組合 (4吋)</span>
+<span class="font-bold text-primary">$250</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">童話午茶組 (泡芙+飲品)</span>
+<span class="font-bold text-primary">$120</span>
+</li>
+<li class="flex justify-between border-b border-outline-variant/20 pb-sm">
+<span class="font-body-md">派對分享盒 (12顆隨選)</span>
+<span class="font-bold text-primary">$320</span>
+</li>
+</ul>
+<div class="mt-lg p-md bg-secondary-container/20 rounded-xl">
+<p class="font-label-sm text-on-secondary-container text-center">※ 部分產品每日限量，售完為止</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Contact -->
+<section class="py-xl" id="about">
+<div class="max-w-[1280px] mx-auto px-lg">
+<div class="bg-primary-container rounded-3xl overflow-hidden flex flex-col lg:flex-row shadow-xl">
+<div class="p-xl lg:w-1/2 flex flex-col justify-center text-on-primary-container">
+<h2 class="font-h2 text-h2 mb-md">親臨太平店，品味現烤滋味</h2>
+<p class="font-body-lg text-on-primary-container/80 mb-lg leading-relaxed">
+                        每一顆泡芙都是職人現場灌漿製作，只有在店內才能品嚐到最酥脆的口感與最新鮮的內餡。期待在太平的街角與您相遇。
+                    </p>
+<div class="space-y-md font-body-md mb-xl">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined bg-white/20 p-2 rounded-full">location_on</span>
+<span>台中市太平區中山路一段153號</span>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined bg-white/20 p-2 rounded-full">call</span>
+<a class="hover:underline" href="tel:0968786785">0968-786-785</a>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined bg-white/20 p-2 rounded-full">schedule</span>
+<span>11:00 - 20:00 (售完為止)</span>
+</div>
+</div>
+<div class="flex gap-md">
+<a class="bg-surface text-primary px-xl py-md rounded-xl font-label-sm hover:scale-[0.98] transition-all inline-block shadow-md" href="https://www.google.com/maps/dir/?api=1&amp;destination=台中市太平區中山路一段153號" target="_blank">
+                            地圖導航
+                        </a>
+</div>
+</div>
+<div class="lg:w-1/2 min-h-[450px] relative">
+<img alt="童話泡芙太平店內景" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ADBb0uhjeDMHQIYghcUHfQ1L41tH2a7blR706q6xj_ahzJnxutQVmsX7beMj3gKy3RnATL-ehcH_JugN0ehy-dc6jfJNhTVuVXLnYoR6qBMp3-DcWizb2x--7eShPTggc16m9FCdC2abWzMq-YF4WfNEyu_kGO5D4Zgye5_Av4BtlYA_sfTjTyKyCuz4HFQXRojvLm-DQb5OruxAF9zKHxcUUOYFS2M5_t47UWpwZD_CZ9_YBZBFfVsWPun2zpnvKXlDwcw_fOoK5HMBWA"/>
+<div class="absolute inset-0 bg-primary/10"></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest w-full mt-xl">
+<div class="max-w-[1280px] mx-auto px-lg py-xl">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-xl items-start">
+<div class="max-w-sm">
+<a class="font-h3 text-h3 text-primary mb-md block" href="#home">童話泡芙</a>
+<p class="font-body-md text-on-surface-variant mb-lg">
+                    追求極致口感的法式甜點工坊，在太平為您手作每一份幸福驚喜。
+                </p>
+</div>
+<div class="space-y-sm">
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-wider mb-md">聯絡資訊</p>
+<div class="space-y-sm text-on-surface-variant">
+<p class="font-body-md">地址：台中市太平區中山路一段153號</p>
+<p class="font-body-md">電話：0968-786-785</p>
+<p class="font-body-md">時間：週一至週日 11:00 - 20:00</p>
+</div>
+</div>
+<div class="space-y-sm">
+<p class="font-label-sm text-label-sm text-primary uppercase tracking-wider mb-md">追蹤我們</p>
+<div class="flex gap-lg">
+<a class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">favorite</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+</div>
+<div class="mt-xl pt-lg border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-md">
+<p class="font-label-sm text-on-surface-variant/60 text-center md:text-left">
+                © 2024 童話泡芙. Handcrafted Elegance in Taiping, Taichung.
+            </p>
+<div class="flex gap-lg">
+<a class="font-label-sm text-on-surface-variant/60 hover:text-primary transition-colors" href="#">隱私政策</a>
+<a class="font-label-sm text-on-surface-variant/60 hover:text-primary transition-colors" href="#">服務條款</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
